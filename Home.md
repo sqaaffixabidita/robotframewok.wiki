@@ -6,16 +6,22 @@ Untuk memulai menggunakan Robot Framework, pertama kita harus melakukan Instalas
 Sebelumnya kita akan melakukan pengecekan apakah Python atau Robot Framework sudah terinstall.
 
 **Pre Check**
-Cek jika Python sudah terinstall
+
+Pengecekan jika Python sudah terinstall
 > python --version
 
 > pip --version
 
+Pengecekan jika Robot Framework sudah terinstal : 
 Check if Robot Framework is already installed
-robot --version
+> robot --version
 Untuk windows :
+> robot --version
+
+Instalasi untuk pengguna windows :
 
 Download Python for Windows
 https://www.python.org/downloads/windows/
+
 Setelah download file python for windows, lakukan instalasi ( run file yang sudah terdownload )
 Selanjutnya cari letak instalasi dari Python tersebut.
