@@ -15,13 +15,18 @@ Pengecekan jika Python sudah terinstall
 Pengecekan jika Robot Framework sudah terinstal : 
 Check if Robot Framework is already installed
 > robot --version
+
 Untuk windows :
 > robot --version
 
 Instalasi untuk pengguna windows :
 
-Download Python for Windows
+* Download Python for Windows
 https://www.python.org/downloads/windows/
 
-Setelah download file python for windows, lakukan instalasi ( run file yang sudah terdownload )
+* Setelah download file python for windows, lakukan instalasi ( run file yang sudah terdownload )
 Selanjutnya cari letak instalasi dari Python tersebut.
+
+* Selanjutnya cari letak instalasi dari Python tersebut.
+contoh : 
+
