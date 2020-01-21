@@ -29,4 +29,4 @@ Selanjutnya cari letak instalasi dari Python tersebut.
 
 * Selanjutnya cari letak instalasi dari Python tersebut.
 contoh : 
-
+![](https://github.com/sqaaffixabidita/robotframewok/blob/master/Letak%20instalasi.PNG)
