@@ -47,3 +47,22 @@ contoh :
 * Lakukan setup lagi pada environment variable - path
 contoh : 
 ![robot path](https://github.com/sqaaffixabidita/robotframewok/blob/master/picture/robot.PNG)
+
+* Cek instalasi robot melakui cmd
+contoh : 
+![Robot cek](https://github.com/sqaaffixabidita/robotframewok/blob/master/picture/robot%20cek.PNG)
+
+* Setelah semua selesai, selanjutnya kita akan melakukan setup pada IDE. 
+* IDE yang akan kita pakai adalah eclipse.
+Download eclipse :
+https://www.eclipse.org/downloads/
+* Install Eclipse.
+* Install Robot editor pada eclipse - menu - Help - Eclipse Marketplace
+![Install Red](https://github.com/sqaaffixabidita/robotframewok/blob/master/picture/Install%20Red.PNG)
+* Download webdriver selenium dan letakan pada root instalasi python
+https://www.seleniumhq.org/download/
+* ![webdriver site](https://github.com/sqaaffixabidita/robotframewok/blob/master/picture/webdriver.PNG)
+-- Letak webdriver --
+contoh : 
+![letak webdriver](https://github.com/sqaaffixabidita/robotframewok/blob/master/picture/letak%20webdriver.PNG)
+* Install Selenium library pada Eclipse
