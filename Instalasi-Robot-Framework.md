@@ -66,3 +66,5 @@ https://www.seleniumhq.org/download/
 contoh : 
 ![letak webdriver](https://github.com/sqaaffixabidita/robotframewok/blob/master/picture/letak%20webdriver.PNG)
 * Install Selenium library pada Eclipse
+Rekomendasi penginstalan menggunakan pip : 
+> pip install --upgrade robotframework-seleniumlibrary
